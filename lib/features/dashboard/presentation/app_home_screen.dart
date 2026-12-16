@@ -48,9 +48,9 @@ class _AppHomeScreenState extends State<AppHomeScreen> {
       primaryField: 'examName',
       secondaryFields: ['className', 'examDate'],
       idField: 'examId',
-      createEndpoint: '/api/Exam/Create',
-      updateEndpoint: '/api/Exam/Update',
-      deleteEndpoint: '/api/Exam/Delete',
+      createEndpoint: '/api/Exam',
+      updateEndpoint: '/api/Exam',
+      deleteEndpoint: '/api/Exam',
       formFields: [
         CrudFieldSpec(key: 'examName', label: 'Exam Name'),
         CrudFieldSpec(key: 'startDate', label: 'Start Date', type: CrudFieldType.date),
