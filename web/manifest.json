@@ -1,6 +1,6 @@
 {
-    "name": "school_saas_teacher",
-    "short_name": "school_saas_teacher",
+    "name": "Vidyasetu Teacher",
+    "short_name": "Vidyasetu Teacher",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
