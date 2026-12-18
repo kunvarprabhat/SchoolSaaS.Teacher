@@ -77,6 +77,14 @@ class AppDashboardScreen extends ConsumerWidget {
         ModuleTile(title: 'Marks Entry', subtitle: 'Enter & review marks', icon: Icons.grade_rounded, color: brandColor, onTap: () => onOpenModule(3)),
         ModuleTile(title: 'Performance', subtitle: 'Student performance insights', icon: Icons.insights_rounded, color: brandColor, onTap: () => onOpenModule(4)),
         ModuleTile(title: 'Lesson Plans', subtitle: 'Lesson planning & subjects', icon: Icons.menu_book_rounded, color: brandColor, onTap: () => onOpenModule(5)),
+        ModuleTile(title: 'Timetable', subtitle: 'Class & teacher schedules', icon: Icons.schedule_rounded, color: brandColor, onTap: () => onOpenModule(6)),
+        ModuleTile(title: 'Substitution', subtitle: 'Proxy & substitute assignments', icon: Icons.swap_calls_rounded, color: brandColor, onTap: () => onOpenModule(7)),
+        ModuleTile(title: 'Question Bank', subtitle: 'Questions & difficulty bank', icon: Icons.help_center_rounded, color: brandColor, onTap: () => onOpenModule(8)),
+        ModuleTile(title: 'LMS Courses', subtitle: 'Digital courses & modules', icon: Icons.cast_for_education_rounded, color: brandColor, onTap: () => onOpenModule(9)),
+        ModuleTile(title: 'LMS Announcements', subtitle: 'Class notices & updates', icon: Icons.campaign_rounded, color: brandColor, onTap: () => onOpenModule(10)),
+        ModuleTile(title: 'Leave Requests', subtitle: 'Apply & track staff leave', icon: Icons.event_busy_rounded, color: brandColor, onTap: () => onOpenModule(11)),
+        ModuleTile(title: 'Online Classes', subtitle: 'Live session attendance', icon: Icons.video_camera_front_rounded, color: brandColor, onTap: () => onOpenModule(12)),
+        ModuleTile(title: 'At-Risk Students', subtitle: 'AI early-warning insights', icon: Icons.warning_amber_rounded, color: brandColor, onTap: () => onOpenModule(13)),
       ],
     );
   }
